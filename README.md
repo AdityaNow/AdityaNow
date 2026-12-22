@@ -2,10 +2,11 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=800&size=24&pause=500&color=1AB0F7&background=FFFFFF00&random=false&width=435&height=35&lines=%F0%9F%91%8B+Hi%2C+I%E2%80%99m+Aditya" alt="Typing SVG" /></a>
 
 ##### 👀  I'm working on Software Automation > Robot Framework, Cypress, Selenium 
-##### :man_student: Pursuing - Master of Technology (MTech) in Software Engineering from BITS - Pilani
-##### :mortar_board: Acquired - Bachelor of Engineering (BE) in Electronics & Telecommunication Engineering
+##### :mortar_board: Earned: Master of Technology (MTech) in Software Engineering — BITS Pilani
+##### :mortar_board: Earned: Bachelor of Engineering (BE) in Electronics & Telecommunication Engineering
 ##### 🌱  Let's Solve Something New!
 ##### 📫  Reach me: adityamali1208@gmail.com
+##### 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/aditya-mali-6742ab197/)
 ________________________________________________________________________________________________
   #### ⚡ Fun facts about me
 - 🐛 I have a secret talent – breaking code! But don't worry, it's all in the name of improvement
@@ -27,6 +28,12 @@ ________________________________________________________________________________
 <p align="left">
     <a href="https://www.selenium.dev">
         <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/>
+    </a>&nbsp;
+    <a href="https://playwright.dev/" target="_blank" rel="noreferrer">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" width="40" height="40"/>
+    </a>&nbsp;
+    <a href="https://www.tricentis.com/" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/tricentis" alt="Tricentis Tosca" width="40" height="40"/>
     </a>&nbsp;
     <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
@@ -68,7 +75,25 @@ ________________________________________________________________________________
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
     </a>&nbsp;
     <a href="https://robotframework.org/" target="_blank" rel="noreferrer">
-        <img src="https://robotframework.org/img/RF.svg" alt="robot framework" width="40" height="40"/>
+        <img src="https://europe1.discourse-cdn.com/flex005/uploads/robotframework1/original/1X/702e61576ed30f6975fd86c11bd2a46402311868.png" alt="robot framework" width="40" height="40"/>
+    </a>&nbsp;
+    <a href="https://www.langchain.com/" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/langchain" alt="LangChain" width="40" height="40"/>
+    </a>&nbsp;
+    <a href="https://huggingface.co/" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" width="40" height="40"/>
+    </a>&nbsp;
+    <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/pytorch" alt="PyTorch" width="40" height="40"/>
+    </a>&nbsp;
+    <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/tensorflow" alt="TensorFlow" width="40" height="40"/>
+    </a>&nbsp;
+    <a href="https://jupyter.org/" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/jupyter" alt="Jupyter" width="40" height="40"/>
+    </a>&nbsp;
+    <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/scikitlearn" alt="scikit-learn" width="40" height="40"/>
     </a>&nbsp;
 </p>
 
